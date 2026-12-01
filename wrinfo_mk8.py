@@ -16,8 +16,8 @@ wr_data = wr_data.sort_values(by=['wr_id'])
 
 #Dictionary of track abbreviations
 abbrevKey = {
-  "MKS":  1,"WP":  2,"SSC":   3,"TR":   4,
-  "MC":   5,"TH":  6,"TM":    7,"SGF":  8,
+  "MKS":  1,"WP":   2,"SSC":  3,"TR":   4,
+  "MC":   5,"TH":   6,"TM":   7,"SGF":  8,
   "SA":   9,"DS":  10,"Ed":  11,"MW":  12,
   "CC":  13,"BDD": 14,"BC":  15,"RR":  16,
   "RMMM":17,"RMC": 18,"RCCB":19,"RTT": 20,
@@ -73,9 +73,9 @@ def createLink(wr):
             return " - " + wr[7]
 
 #Simple display of time, player, country and link
-def slashWR(dictID, ccInput):
-    wr = findWR(dictID, ccInput)
-    wr0 = findTiedWR(dictID, ccInput)
+def slashWR(dictID):
+    wr = findWR(dictID)
+    wr0 = findTiedWR(dictID)
     if wr0.empty:
         print(
             createTime(wr),"by",
